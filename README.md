@@ -30,3 +30,7 @@ tf-var-audit ./modules --recursive --ignore-unused-inputs --format json --exit-c
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [tf-unused-vars](https://github.com/moveeeax/tf-unused-vars/issues/1).
